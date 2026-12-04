@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* React host reset; the original StackHop game stylesheet remains the visual source of truth. */
+html, body, #root { min-height: 100%; }
+#root { position: relative; isolation: isolate; }
+.shell { position: relative; z-index: 2; }
+#ocean, #scanlines { position: fixed; inset: 0; pointer-events: none; }
+#ocean { z-index: 0; }
+#scanlines { z-index: 9; }
