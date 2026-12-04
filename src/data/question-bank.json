@@ -1,0 +1,195 @@
+[
+  {
+    "id": "network-protocols",
+    "prompt": "Name a network or internet protocol",
+    "hint": "Transport, application, discovery, and secure-connection protocols count.",
+    "answers": [
+      ["TCP", 1974, 430, ["transmission control protocol"]],
+      ["UDP", 1980, 410, ["user datagram protocol"]],
+      ["IP", 1974, 400, ["internet protocol"]],
+      ["HTTP", 1991, 390, ["hypertext transfer protocol"]],
+      ["HTTPS", 1994, 370],
+      ["FTP", 1971, 340, ["file transfer protocol"]],
+      ["SMTP", 1982, 320, ["simple mail transfer protocol"]],
+      ["DNS", 1983, 300, ["domain name system"]],
+      ["DHCP", 1993, 260],
+      ["SSH", 1995, 230, ["secure shell"]],
+      ["TLS", 1999, 210, ["transport layer security"]],
+      ["QUIC", 2012, 120],
+      ["WebSocket", 2011, 100],
+      ["MQTT", 1999, 70],
+      ["NTP", 1985, 45, ["network time protocol"]]
+    ]
+  },
+  {
+    "id": "network-hardware",
+    "prompt": "Name a type of networking hardware",
+    "hint": "Think of equipment that connects, routes, repeats, or protects network traffic.",
+    "answers": [
+      ["Router", 1981, 430], ["Switch", 1990, 420], ["Modem", 1958, 400],
+      ["Network interface card", 1980, 360, ["nic", "network adapter"]],
+      ["Wireless access point", 1997, 340, ["access point", "wifi access point"]],
+      ["Hub", 1980, 300, ["network hub"]], ["Bridge", 1980, 270, ["network bridge"]],
+      ["Repeater", 1980, 240, ["network repeater"]], ["Gateway", 1980, 210, ["network gateway"]],
+      ["Firewall", 1988, 190], ["Load balancer", 1990, 150],
+      ["Optical transceiver", 1990, 110, ["fiber transceiver"]],
+      ["Media converter", 1990, 70], ["PoE injector", 2003, 35],
+      ["Cellular base station", 1980, 18, ["base station", "cell tower"]]
+    ]
+  },
+  {
+    "id": "web-technologies",
+    "prompt": "Name a web technology or browser API",
+    "hint": "Web standards, browser capabilities, and foundational web technologies count.",
+    "answers": [
+      ["HTML", 1991, 430], ["CSS", 1996, 420], ["JavaScript", 1995, 410, ["js"]],
+      ["WebAssembly", 2017, 230, ["wasm"]], ["WebGL", 2011, 190],
+      ["WebRTC", 2011, 170], ["Service Workers", 2014, 145, ["service worker"]],
+      ["WebSockets", 2011, 130, ["websocket"]], ["IndexedDB", 2011, 105],
+      ["Web Components", 2011, 90], ["WebGPU", 2023, 55],
+      ["Geolocation API", 2009, 45, ["geolocation"]],
+      ["Canvas API", 2004, 35, ["canvas"]], ["Web Audio API", 2011, 20],
+      ["Fetch API", 2015, 12, ["fetch"]]
+    ]
+  },
+  {
+    "id": "passive-components",
+    "prompt": "Name a passive electronic component",
+    "hint": "Components that store, transfer, or dissipate energy without active gain count.",
+    "answers": [
+      ["Resistor", 1900, 430], ["Capacitor", 1745, 420], ["Inductor", 1831, 400],
+      ["Transformer", 1885, 370], ["Potentiometer", 1841, 330], ["Thermistor", 1930, 270],
+      ["Varistor", 1930, 220], ["Ferrite bead", 1940, 190], ["Crystal resonator", 1917, 160, ["crystal"]],
+      ["Fuse", 1890, 130], ["Choke", 1890, 100], ["Trimmer capacitor", 1930, 75],
+      ["Photoresistor", 1873, 45, ["ldr", "light dependent resistor"]],
+      ["Shunt", 1900, 25, ["current shunt"]], ["NTC thermistor", 1930, 12]
+    ]
+  },
+  {
+    "id": "semiconductor-packages",
+    "prompt": "Name an integrated-circuit package type",
+    "hint": "Through-hole and surface-mount package families both count.",
+    "answers": [
+      ["DIP", 1964, 430, ["dual in line package"]], ["SOIC", 1970, 400],
+      ["QFP", 1980, 370, ["quad flat package"]], ["BGA", 1989, 350, ["ball grid array"]],
+      ["QFN", 1990, 320, ["quad flat no lead"]], ["TO-220", 1960, 290],
+      ["TO-92", 1960, 260], ["SOT-23", 1990, 220], ["PGA", 1970, 180, ["pin grid array"]],
+      ["LGA", 1990, 145, ["land grid array"]], ["DFN", 2000, 110, ["dual flat no lead"]],
+      ["CSP", 1990, 85, ["chip scale package"]], ["PLCC", 1980, 55],
+      ["SOP", 1970, 28, ["small outline package"]], ["WLCSP", 2000, 10, ["wafer level chip scale package"]]
+    ]
+  },
+  {
+    "id": "power-conversion",
+    "prompt": "Name a DC-DC converter topology",
+    "hint": "Common switching-regulator and isolated converter topologies count.",
+    "answers": [
+      ["Buck", 1960, 430, ["buck converter", "step down"]],
+      ["Boost", 1960, 420, ["boost converter", "step up"]],
+      ["Buck-boost", 1960, 390, ["buck boost converter"]],
+      ["Flyback", 1930, 350, ["flyback converter"]],
+      ["Forward converter", 1960, 300], ["Push-pull", 1960, 260, ["push pull converter"]],
+      ["Half-bridge", 1960, 230, ["half bridge converter"]],
+      ["Full-bridge", 1960, 210, ["full bridge converter"]],
+      ["SEPIC", 1970, 170, ["single ended primary inductance converter"]],
+      ["Ćuk converter", 1977, 125, ["cuk converter"]],
+      ["LLC resonant", 1990, 85, ["llc converter"]],
+      ["Zeta converter", 1990, 55], ["Forward-flyback", 1990, 25],
+      ["Resonant tank converter", 1980, 12, ["resonant converter"]]
+    ]
+  },
+  {
+    "id": "programming-paradigms",
+    "prompt": "Name a programming paradigm",
+    "hint": "Broad styles of structuring programs and expressing computation count.",
+    "answers": [
+      ["Procedural", 1957, 430, ["procedural programming"]],
+      ["Object-oriented", 1967, 420, ["oop", "object oriented programming"]],
+      ["Functional", 1958, 390, ["functional programming"]],
+      ["Declarative", 1970, 350, ["declarative programming"]],
+      ["Logic programming", 1972, 310], ["Event-driven", 1970, 280, ["event driven programming"]],
+      ["Concurrent", 1965, 240, ["concurrent programming"]],
+      ["Dataflow", 1970, 190, ["data flow programming"]],
+      ["Reactive", 1990, 150, ["reactive programming"]],
+      ["Aspect-oriented", 1997, 100, ["aop"]],
+      ["Generic programming", 1985, 75], ["Prototype-based", 1986, 45],
+      ["Array programming", 1960, 25], ["Constraint programming", 1970, 12]
+    ]
+  },
+  {
+    "id": "storage-media",
+    "prompt": "Name a computer storage medium",
+    "hint": "Magnetic, optical, solid-state, and early data-storage media count.",
+    "answers": [
+      ["Punch card", 1890, 430, ["punched card"]], ["Magnetic tape", 1928, 420],
+      ["Hard disk drive", 1956, 410, ["hdd", "hard drive"]], ["Floppy disk", 1971, 390, ["diskette"]],
+      ["CD-ROM", 1985, 350, ["compact disc read only memory"]], ["DVD", 1995, 320],
+      ["USB flash drive", 2000, 290, ["flash drive", "thumb drive"]],
+      ["SD card", 1999, 250, ["secure digital card"]], ["Blu-ray Disc", 2006, 210, ["blu ray"]],
+      ["Solid-state drive", 1991, 180, ["ssd"]], ["NVMe SSD", 2013, 125, ["nvme"]],
+      ["Paper tape", 1846, 90], ["Magnetic drum", 1932, 55],
+      ["Zip disk", 1994, 28], ["Optical disk", 1965, 10, ["optical disc"]]
+    ]
+  },
+  {
+    "id": "computing-eras",
+    "prompt": "Name a major era or generation of computing",
+    "hint": "Common historical periods and hardware generations count.",
+    "answers": [
+      ["Mechanical computing", 1642, 430], ["Electromechanical computing", 1930, 400],
+      ["Vacuum tube computers", 1940, 380, ["first generation computers"]],
+      ["Transistor computers", 1956, 350, ["second generation computers"]],
+      ["Integrated circuit computers", 1964, 320, ["third generation computers"]],
+      ["Microprocessor era", 1971, 300, ["fourth generation computers"]],
+      ["Personal computer era", 1975, 270, ["pc era"]],
+      ["Workstation era", 1980, 210], ["World Wide Web era", 1991, 180, ["web era"]],
+      ["Mobile computing era", 2007, 150], ["Cloud computing era", 2006, 115],
+      ["Big data era", 2010, 75], ["Deep learning era", 2012, 45],
+      ["Generative AI era", 2022, 20], ["Quantum computing era", 1980, 8]
+    ]
+  },
+  {
+    "id": "ai-model-types",
+    "prompt": "Name a type of machine-learning model or architecture",
+    "hint": "Classical machine-learning methods and neural-network architectures count.",
+    "answers": [
+      ["Linear regression", 1805, 430], ["Decision tree", 1963, 410],
+      ["Support vector machine", 1995, 380, ["svm"]], ["Random forest", 2001, 350],
+      ["Multilayer perceptron", 1960, 320, ["mlp"]], ["Convolutional neural network", 1989, 290, ["cnn"]],
+      ["Recurrent neural network", 1986, 260, ["rnn"]], ["LSTM", 1997, 230, ["long short term memory"]],
+      ["Autoencoder", 1986, 190], ["Generative adversarial network", 2014, 160, ["gan"]],
+      ["Variational autoencoder", 2013, 125, ["vae"]], ["Transformer", 2017, 95],
+      ["Graph neural network", 2005, 65, ["gnn"]], ["Diffusion model", 2015, 35],
+      ["State-space model", 1960, 12]
+    ]
+  },
+  {
+    "id": "robotics-sensors",
+    "prompt": "Name a sensor used in robotics",
+    "hint": "Sensors for motion, distance, position, force, and environmental awareness count.",
+    "answers": [
+      ["LiDAR", 1960, 430, ["lidar"]], ["Radar", 1935, 410],
+      ["Ultrasonic sensor", 1960, 390], ["IMU", 1990, 360, ["inertial measurement unit"]],
+      ["Wheel encoder", 1950, 330, ["encoder"]], ["Depth camera", 2010, 290],
+      ["Force-torque sensor", 1970, 250, ["force torque sensor"]],
+      ["Proximity sensor", 1950, 220], ["GPS receiver", 1978, 190, ["gnss receiver"]],
+      ["Optical flow sensor", 1980, 150], ["Tactile sensor", 1980, 115],
+      ["Magnetometer", 1832, 85], ["Barometer", 1643, 55],
+      ["Time-of-flight sensor", 2000, 25, ["tof sensor"]],
+      ["Event camera", 2008, 10, ["neuromorphic camera"]]
+    ]
+  },
+  {
+    "id": "embedded-platforms",
+    "prompt": "Name a microcontroller or embedded-computing platform",
+    "hint": "Development boards, MCU families, and embedded computing boards count.",
+    "answers": [
+      ["Arduino", 2005, 430], ["Raspberry Pi", 2012, 420], ["ESP32", 2016, 390],
+      ["STM32", 2007, 360], ["AVR", 1996, 330], ["PIC microcontroller", 1976, 300, ["pic"]],
+      ["BeagleBone", 2011, 260], ["Teensy", 2008, 230], ["RP2040", 2021, 190],
+      ["nRF52", 2015, 160], ["MSP430", 1993, 120], ["Mbed", 2009, 90],
+      ["PSoC", 2002, 55], ["Zephyr RTOS", 2016, 25, ["zephyr"]],
+      ["FreeRTOS", 2003, 10]
+    ]
+  }
+]

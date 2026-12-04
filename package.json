@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "validate:questions": "node scripts/validate-questions.mjs",
+    "test:question-engine": "node scripts/test-question-engine.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.23.24",
